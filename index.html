@@ -10,8 +10,8 @@
 <body>
 <!-- LeadGrow Marketing Engine Audit sales page. Paste into a GoHighLevel Custom Code (HTML) element in a full-width section.
      Proof: tax attorney and precious metals labels cleared by Cynthia 2026-12-17; the other two results stay unlabeled.
-     Booking link: the Marketing Engine Audit Call calendar (20 min, Fridays), created 2026-12-17.
-     Price set to $5,000 on 2026-12-23. -->
+     Booking link: the Marketing Engine Audit Call calendar (20 min, Mon, Tue, Wed, Fri), created 2026-12-17.
+     Price set to $5,000 on 2026-12-23. Rewritten and redesigned 2026-12-23. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap">
@@ -89,7 +89,7 @@
 .lga details[open] summary::after{content:"\2013"}
 .lga details p{font-size:16px;padding-bottom:18px}
 .lga .ctabox{border:1px solid var(--cyan);border-radius:20px;padding:50px 40px;text-align:center;background:var(--surface-raised);box-shadow:var(--shadow-card)}
-.lga .ctabox .q{font-family:var(--sans);font-size:clamp(28px,3.5vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.027em;color:var(--ink);max-width:22em;margin:0 auto}
+.lga .ctabox .q{text-wrap:balance;font-family:var(--sans);font-size:clamp(28px,3.5vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.027em;color:var(--ink);max-width:22em;margin:0 auto}
 .lga .ps{max-width:46em;font-size:16px}
 .lga .ps b{color:var(--white)}
 .lga footer{background:var(--ground-header);font-size:14px;color:var(--ink-light)}
@@ -108,6 +108,59 @@
 @media (max-width:900px){.lga .areas{grid-template-columns:1fr 1fr}.lga .hero-grid,.lga .cols{grid-template-columns:1fr}.lga .stats{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.lga .areas{grid-template-columns:1fr}.lga section{padding-block:50px}.lga .stats{grid-template-columns:1fr}.lga .guarantee{padding:25px}}
 @media (prefers-reduced-motion:reduce){.lga *{transition:none !important}}
+.lga .eyebrow{font-size:16px;letter-spacing:.04em;text-transform:none;font-weight:600;color:#BEE417}
+.lga h1,.lga h2,.lga .area h3,.lga .steps h3,.lga .bonus h3{font-family:var(--display)}
+.lga h1{font-size:clamp(42px,5.4vw,66px);line-height:1.08}
+.lga h2{font-weight:700;max-width:22em}
+.lga .hero{padding-block:32px 90px}
+.lga .hero-grid{align-items:center;margin-top:44px}
+.lga .under{font-size:18px;margin-top:18px}
+.lga .btn-cta{text-transform:none;letter-spacing:0;text-shadow:none;font-size:22px;padding:20px 34px;color:#06231A}
+.lga .btn-outline{font-size:17px;color:#4FE08F;border-color:#4FE08F}
+.lga .body-xl{line-height:1.6;color:#F1F6F8}
+.lga .band{background:#121A24}
+.lga .story{background:linear-gradient(120deg,#0E3B40 0%,#1B2C4A 60%,#33285A 100%)}
+.lga .ticket{padding:30px;border-width:2px}
+.lga .who{display:flex;gap:18px;align-items:center;font-size:18px;line-height:1.45;padding-bottom:22px;color:#fff}
+.lga .who b{font-size:22px;font-weight:700}
+.lga .who img{width:96px;height:96px;border-radius:50%;flex:none}
+.lga .ticket .row:first-of-type{border-top:0}
+.lga .ticket .who+.row{border-top:1px solid var(--divider);padding-top:18px}
+.lga .ticket .row{color:#F1F6F8}
+.lga .ticket .price{font-size:52px;color:#BEE417}
+.lga .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.lga .nums div{background:rgba(8,14,22,.55);border-radius:16px;padding:26px 28px}
+.lga .nums b{display:block;font-family:var(--display);font-size:clamp(52px,7vw,84px);line-height:1;font-weight:800;color:var(--c)}
+.lga .nums span{display:block;margin-top:10px;font-size:21px;line-height:1.4;color:#fff}
+.lga .areas.two{grid-template-columns:1fr 1fr}
+.lga .steps{list-style:none;margin-bottom:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:34px 44px;counter-reset:s}
+.lga .steps li{counter-increment:s;position:relative;padding-left:84px;min-height:64px}
+.lga .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:60px;height:60px;border-radius:50%;background:var(--c);color:#0B0E13;font:800 30px/60px var(--display);text-align:center}
+.lga .steps h3{font-size:27px;font-weight:700}
+.lga .steps p{font-size:20px;line-height:1.5;color:#F1F6F8}
+.lga .checks{gap:18px}
+.lga .checks li{font-size:21px;line-height:1.5;padding-left:42px}
+.lga .checks li::before{width:27px;height:27px;top:3px;background:#4FD05A}
+.lga .bonus{background:var(--g-card-b);border-radius:20px;padding:36px}
+.lga .bonus .tag{color:#BEE417;font-weight:700;font-size:18px}
+.lga .bonus h3{font-size:32px;font-weight:700}
+.lga .bonus p{font-size:20px;line-height:1.5}
+.lga .bonus .ask{background:rgba(8,14,22,.5);border-radius:12px;padding:16px 20px;font-weight:600;color:#fff}
+.lga .me{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
+.lga .me img{width:300px;height:300px;border-radius:50%}
+.lga .sig{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.35;color:#fff}
+.lga .sig span{font:400 18px var(--sans)}
+.lga summary{font-size:21px;padding-block:18px}
+.lga details{border-color:#3A4A5C}
+.lga details p{font-size:20px;line-height:1.55}
+.lga .faq{max-width:none}
+.lga .ctabox{border:0;background:linear-gradient(120deg,#0E3B40 0%,#1B2C4A 60%,#33285A 100%);padding:64px 40px}
+.lga .ctabox .q{text-wrap:balance;font-family:var(--display);font-size:clamp(32px,4.4vw,52px);line-height:1.15}
+.lga .ps{font-size:20px;text-align:center;max-width:none}
+.lga .ps a{color:#5EE0E6}
+.lga footer{font-size:16px}
+@media (max-width:900px){.lga .steps,.lga .areas.two{grid-template-columns:1fr}.lga section{padding-block:72px}.lga .me{grid-template-columns:200px 1fr;gap:32px}.lga .me img{width:200px;height:200px}}
+@media (max-width:560px){.lga .wrap{padding-inline:20px}.lga section{padding-block:56px}.lga .body-xl{font-size:20px}.lga .topbar{padding-block:12px;flex-wrap:nowrap}.lga .lockup{font-size:16px;line-height:1.3}.lga .btn-outline{padding:11px 16px;white-space:nowrap}.lga .hero{padding-block:12px 56px}.lga .hero-grid{margin-top:24px}.lga .btn-cta{display:block;text-align:center;padding-inline:16px}.lga .nums{grid-template-columns:1fr;gap:14px}.lga .nums div{padding:20px 22px}.lga .area{padding:20px 22px 22px}.lga .areas{gap:14px}.lga .steps li{padding-left:66px}.lga .steps li::before{width:48px;height:48px;font-size:24px;line-height:48px}.lga .me{grid-template-columns:1fr;text-align:left}.lga .bonus{padding:26px}.lga .ctabox{padding:40px 22px}.lga .stat{padding:22px}}
 </style>
 <div class="lga">
 
@@ -115,79 +168,55 @@
   <div class="wrap">
     <div class="topbar">
       <a class="lockup" href="https://leadgrow.io">LeadGrow <span>Authority Systems&trade;</span></a>
-      <a target="_blank" rel="noopener" class="btn-outline" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Talk with Us</a>
+      <a target="_blank" rel="noopener" class="btn-outline" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Book a Call</a>
     </div>
     <div class="hero-grid">
       <div>
-        <p class="eyebrow">For Owners of Established Businesses Doing $2M to $20M</p>
+        <p class="eyebrow">For owners of businesses doing $2M to $20M</p>
         <h1 class="mt20">You're paying for all this marketing. <span class="grad">Is it working?</span></h1>
-        <p class="lead mt30">I go through every tool, vendor, and subscription you pay for. You'll see what each one costs, what it brings back, and what to fix first. <b>$5,000, credited toward whatever we fix.</b></p>
-        <div class="mt40"><a target="_blank" rel="noopener" class="btn-cta" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Talk with Us</a></div>
+        <p class="lead mt30">I go through every tool, vendor, and subscription you pay for. You'll see what each one costs, what it brings back, and what to fix first.</p>
+        <div class="mt40"><a target="_blank" rel="noopener" class="btn-cta" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Book a 20-Minute Call</a></div>
+        <p class="under">The call is free. We'll see if the audit makes sense for you.</p>
       </div>
       <aside class="ticket" aria-label="Audit details">
-        <div class="row"><span class="price">$5,000</span><br>Credited in full toward the next engagement</div>
-        <div class="row"><b>The report is yours</b> either way, ranked by dollar impact</div>
-        <div class="row"><b>My promise:</b> if I miss something we agreed to look at, I finish it at no charge</div>
-        <div class="row"><b>Capacity:</b> Cynthia runs these personally and takes four a month</div>
+        <div class="who"><img src="https://leadgrow.io/wp-content/uploads/2025/12/Cynthia-Headshots.png" alt="Cynthia Dalton" width="96" height="96"><div><b>Cynthia Dalton</b><br>I run every audit myself</div></div>
+        <div class="row"><span class="price">$5,000</span><br>Goes toward the work if you want us to fix what we find</div>
+        <div class="row"><b>The report is yours</b> either way</div>
+        <div class="row"><b>Four audits a month</b>, so each one gets my full attention</div>
       </aside>
     </div>
   </div>
 </header>
 
+<section class="band story">
+  <div class="wrap">
+    <h2>An agency reported more than 7,000 leads to one of our clients. <span class="grad">I checked.</span></h2>
+    <div class="nums mt40">
+      <div style="--c:#BEE417"><b>7,000+</b><span>leads on the report</span></div>
+      <div style="--c:#FF9B8A"><b>0</b><span>filled out a form</span></div>
+      <div style="--c:#FF9B8A"><b>0</b><span>became a client</span></div>
+    </div>
+    <p class="body-xl narrow mt40">They were people clicking a link in an email. The client had been paying for that report for months.</p>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
-    <div class="quoteblock">
-      <p class="big">An agency once reported more than 7,000 leads to one of our clients. I checked. They were people clicking a link in an email. Not one filled out a form. Not one became a client.</p>
-      <p class="mt20">That report had been accepted, filed, and paid for, for months.</p>
-    </div>
-    <div class="narrow mt40">
-      <p class="body-xl">You built your business over 15 or more years on referrals, reputation, and work that holds up. Somewhere along the way, the marketing grew into a pile: a CRM someone set up in 2019, an email tool that doesn't talk to it, a website vendor, a social person, an ads login nobody checks. Money goes out every month. What comes back is a feeling.</p>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>The Pile Has a Price</h2>
-    <div class="cols mt40">
-      <div>
-        <p class="body-xl">You can't name what your marketing produced last quarter. Not because you aren't paying attention. Because the engine was assembled one emergency at a time, by different people, and no part of it reports to any other part. You run the rest of your business on numbers. This is the one department that gets away with vibes.</p>
-      </div>
-      <div>
-        <p class="body-xl">The monthly bill is the small cost. The real costs: the lead that sat unanswered because nobody owns the inbox. The $30,000 a year in tools where two do the same job. The vendor you keep paying because firing them means admitting nobody knows what they do. And every week without an answer on AI, a competitor is becoming the name ChatGPT gives your prospects. Guessing was affordable in 2019. It compounds now.</p>
-      </div>
+    <h2>Does Any of This Sound Familiar?</h2>
+    <p class="body-xl narrow mt20">You run the rest of your business on numbers. Marketing got added one piece at a time, by different people, and no one ever put it together.</p>
+    <div class="areas two mt40">
+      <div class="area" style="--c:#BEE417"><h3>Two tools, one job</h3><p class="mt10">They were bought years apart by different people. Both still bill you every month.</p></div>
+      <div class="area" style="--c:#22C98A"><h3>The lead nobody answered</h3><p class="mt10">It came in. It sat there. Nobody was sure whose inbox it was.</p></div>
+      <div class="area" style="--c:#22C7D6"><h3>The vendor nobody can explain</h3><p class="mt10">You keep paying because no one can say what would happen if you stopped.</p></div>
+      <div class="area" style="--c:#A78BFA"><h3>The name AI gives instead</h3><p class="mt10">Someone asks ChatGPT who to call. It names your competitor.</p></div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Find the Leak Before You Buy a <span class="grad">Bigger Bucket</span></h2>
-    <p class="body-xl narrow mt30">The Marketing Engine Audit is one engagement, run on a fixed system, that pins down your baseline: every tool and vendor, what each costs, what each produces, where the leaks are, and what to fix first. Not a strategy deck. A diagnosis with a ranked list.</p>
-    <div class="cols mt40">
-      <div class="card ga">
-        <h3>What the Audit Covers</h3>
-        <ul>
-          <li>Every tool, vendor, and subscription inventoried, with cost and output per line</li>
-          <li>A plain-English findings report, ranked by dollar impact, that you own outright</li>
-          <li>Which AI teammates to hire first, and the permission rules each needs before it touches anything</li>
-          <li>A live walkthrough session where we go through the findings together</li>
-        </ul>
-      </div>
-      <div class="card gb">
-        <h3>The Scope Rule, Stated Up Front</h3>
-        <p class="mt10">We cap the doing, not the seeing. Everything we notice goes on your list, valued in dollars. Nothing gets "fixed" into an invoice without your okay. You see the whole picture first, then you decide what happens next and who does it.</p>
-        <h3 class="mt20">The Bonus: the "What Can It See?" Review</h3>
-        <p class="mt10">For every tool in your stack, a plain answer to two questions most owners haven't asked: what can this thing see about my clients, and what can it do on its own? For a business built on trust, this page alone is worth the fee.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
+<section class="band">
   <div class="wrap">
     <h2>What I Look At</h2>
-    <p class="body-xl narrow mt30">Nine areas of your marketing. I find what's inefficient, and you get a plan for what to fix first.</p>
+    <p class="body-xl narrow mt20">Nine areas of your marketing. I find what's inefficient, and you get a plan for what to fix first.</p>
     <div class="areas mt40">
       <div class="area" style="--c:#BEE417"><h3>Money</h3><p class="mt10">What every vendor and tool costs, and what it brings back</p></div>
       <div class="area" style="--c:#8FDB2E"><h3>People and tools</h3><p class="mt10">Who owns each piece, and what overlaps</p></div>
@@ -202,80 +231,91 @@
   </div>
 </section>
 
-<section style="padding-top:0">
+<section>
   <div class="wrap">
-    <h2>What the Audit Has Found</h2>
-    <p class="mt20" style="font-size:19px">Real client results. Names left out.</p>
-    <div class="stats mt30">
-      <div class="stat" style="--c:#BEE417"><div class="n">$500,000</div><p>Closed from a tax attorney's email list that had been dark for two years, warmed properly over four months.</p></div>
-      <div class="stat" style="--c:#22C98A"><div class="n">31,000</div><p>Views from one video on a precious metals dealer's channel, with 300 new subscribers against a 3,000 subscriber annual goal.</p></div>
-      <div class="stat" style="--c:#22C7D6"><div class="n">300,000</div><p>Search impressions in a year on one client's restructured content, up from roughly 1,000.</p></div>
-      <div class="stat" style="--c:#A78BFA"><div class="n">#1</div><p>A client's eleven year old page, refreshed: now the top page on the site and cited in AI answers.</p></div>
-    </div>
+    <h2>How It Works</h2>
+    <ol class="steps mt40">
+      <li style="--c:#BEE417"><h3>We talk for 20 minutes</h3><p class="mt10">You tell me what you're paying for and what's bothering you. If the audit isn't a fit, I'll tell you.</p></li>
+      <li style="--c:#22C98A"><h3>You give me access</h3><p class="mt10">I need about two hours of your team's time in total.</p></li>
+      <li style="--c:#22C7D6"><h3>I go through all nine areas</h3><p class="mt10">I do this myself. Everything I notice goes on your list.</p></li>
+      <li style="--c:#A78BFA"><h3>We walk through it together</h3><p class="mt10">You get the report, ranked by dollar impact. Then you decide what happens next, and who does it.</p></li>
+    </ol>
+    <div class="mt40"><a target="_blank" rel="noopener" class="btn-cta" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Book a 20-Minute Call</a></div>
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="guarantee">
-      <h3>My Promise to You</h3>
-      <p class="body-xl mt20">You'll know what every tool and vendor costs, what it brings back, and what to fix first. If I miss something we agreed to look at, I'll finish it at no charge. And your $5,000 goes toward whatever we do next.</p>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
+<section class="band">
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>Who Runs It</h2>
-        <p class="body-xl mt30">I'm Cynthia Dalton. Twenty-seven years in marketing and sales, most of it with trust-based businesses: financial services, tax, medical, and alternative assets. I run my own company on the same audited, connected, AI-assisted engine I recommend, and I start every engagement the same way: audit first, opinions after. I am the person who checks the 7,000 leads.</p>
-      </div>
-      <div>
-        <h2>What You Walk Away With</h2>
+        <h2>What You Get</h2>
         <ul class="checks mt30">
-          <li>You answer "what does our marketing produce?" with a number, in any meeting, forever</li>
-          <li>You stop paying for overlap, abandonment, and vendors whose output can't be named</li>
-          <li>You know which jobs an AI teammate should take first, safely</li>
-          <li>The next marketing dollar lands on the ranked list, not on the loudest pitch</li>
+          <li>A list of every tool, vendor, and subscription, with what each one costs and produces</li>
+          <li>A plain-English report, ranked by dollar impact</li>
+          <li>The jobs an AI teammate could take first, and what it should never touch</li>
+          <li>A live session where we go through all of it together</li>
         </ul>
+      </div>
+      <div class="bonus">
+        <p class="tag">Also included</p>
+        <h3 class="mt10">What can your tools see?</h3>
+        <p class="mt20">For every tool you use, I answer two questions most owners haven't asked:</p>
+        <p class="ask mt20">What can it see about my clients?</p>
+        <p class="ask mt10">What can it do on its own?</p>
       </div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
+<section>
+  <div class="wrap">
+    <h2>What Clients Have Seen</h2>
+    <p class="body-xl mt20">Real results from our client work, names left out. Every business is different, so yours will be too.</p>
+    <div class="stats mt40">
+      <div class="stat" style="--c:#BEE417"><div class="n">$500,000</div><p>Closed from a tax attorney's email list that had been silent for two years. We warmed it back up over four months.</p></div>
+      <div class="stat" style="--c:#22C98A"><div class="n">31,000</div><p>Views on one video for a precious metals dealer. It brought in 300 new subscribers.</p></div>
+      <div class="stat" style="--c:#22C7D6"><div class="n">300,000</div><p>Search impressions in a year for one client's content, up from about 1,000.</p></div>
+      <div class="stat" style="--c:#A78BFA"><div class="n">#1</div><p>An eleven-year-old page we refreshed is now the top page on that client's site, and AI answers cite it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band story">
+  <div class="wrap">
+    <div class="me">
+      <img src="https://leadgrow.io/wp-content/uploads/2025/12/Cynthia-Headshots.png" alt="Cynthia Dalton, founder of LeadGrow" width="300" height="300" loading="lazy">
+      <div>
+        <h2>My Promise to You</h2>
+        <p class="body-xl mt20">You'll know what every tool and vendor costs, what it brings back, and what to fix first. If I miss something we agreed to look at, I'll finish it at no charge.</p>
+        <p class="body-xl mt20">I've spent 27 years in marketing and sales, most of it with businesses built on trust: financial services, tax, medical, and alternative assets. I audit first and give opinions after.</p>
+        <p class="sig mt20">Cynthia Dalton<br><span>Founder, LeadGrow</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
   <div class="wrap">
     <h2>Questions Owners Ask</h2>
     <div class="faq mt40">
-      <details><summary>We already have vendors.</summary><p>Good. The audit measures them. The ones producing will love it, because for the first time there will be a document that proves it.</p></details>
-      <details><summary>Will this be another report in a drawer?</summary><p>The report is ranked by dollar impact and walked through live. The first item on the list usually pays for the document.</p></details>
-      <details><summary>Can't you just fix things as you find them?</summary><p>No. We cap the doing, not the seeing. You get the whole picture first, then decide. That protects you from the "while we're in here" invoice.</p></details>
-      <details><summary>We've been burned by marketers before.</summary><p>That is the reason this starts with a $5,000 diagnosis instead of a monthly commitment. One fee, full visibility, then you decide. And the fee is credited toward whatever comes next, if anything does.</p></details>
-      <details><summary>What do you need from us?</summary><p>Access, and about two hours of your team's time. Your calendar barely notices.</p></details>
-      <details><summary>Why is a $5,000 audit worth it against what agencies charge?</summary><p>Audits of this depth run $3,000 to $10,000, and most arrive as a deck of opinions. This one arrives as an inventory with dollar figures on it. You pay for it once, against marketing bills that come every month.</p></details>
+      <details open><summary>We already have vendors.</summary><p>Good. You can keep them. The audit shows what each one produces, so the good ones finally get credit for it.</p></details>
+      <details><summary>Will this be another report in a drawer?</summary><p>It's a ranked list in plain English, and we go through it together, live. You'll leave that session knowing what to do first.</p></details>
+      <details><summary>Can't you just fix things as you find them?</summary><p>I'd rather show you everything first. Nothing gets fixed, or billed, without your okay.</p></details>
+      <details><summary>We've been burned by marketers before.</summary><p>That's why this starts with one fee and no monthly commitment. You see everything, and then you decide.</p></details>
+      <details><summary>What do you need from us?</summary><p>Access to your tools, and about two hours of your team's time.</p></details>
+      <details><summary>Do I have to hire you afterward?</summary><p>No. The report is yours. Your team can use it, or another agency can. If you do want us to fix things, your $5,000 goes toward that work.</p></details>
     </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Ninety Days From Now</h2>
-    <p class="body-xl narrow mt30">You open one report and see what came in, from where, and what it cost. Your tools talk to each other. An AI teammate handles the first drafts and the follow-up that used to slip. When someone pitches you software, you check the list and say no in 30 seconds. Marketing becomes a department you run, like the others.</p>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap">
     <div class="ctabox">
-      <p class="q">What is your marketing actually producing? Twenty minutes, and you'll know whether this is your next move.</p>
-      <div class="mt40"><a target="_blank" rel="noopener" class="btn-cta" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Talk with Us</a></div>
-      <p class="mt30" style="font-size:15px">Four audits a month. The leaks don't pause while you think about it.</p>
+      <p class="q">Find out what your marketing is bringing back.</p>
+      <p class="body-xl mt20">Start with 20 minutes. You'll know by the end whether the audit is worth it for you.</p>
+      <div class="mt30"><a target="_blank" rel="noopener" class="btn-cta" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Book a 20-Minute Call</a></div>
     </div>
-    <div class="ps mt40">
-      <p><b>PS.</b> If you read this far and thought "we're probably fine," come to one of my free Wednesday workshops first and bring your questions. <a href="https://learnwithcynthia.ai/wednesdays" style="color:#07B6D5">Save your seat</a></p>
-      <p class="mt20"><b>PPS.</b> Your $5,000 is credited toward whatever we do next, and the report is yours either way.</p>
-    </div>
+    <p class="ps mt40">Not ready for a call? Come to a free Wednesday workshop and bring your questions. <a href="https://learnwithcynthia.ai/wednesdays">Save your seat</a></p>
   </div>
 </section>
 
