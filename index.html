@@ -38,7 +38,8 @@
 .lga h1{font-size:clamp(38px,5vw,56px);line-height:1.15;font-weight:800}
 .lga h2{font-size:clamp(32px,4vw,45px);line-height:1.2;font-weight:600}
 .lga h3{font-family:var(--sans);color:var(--white);font-size:22px;line-height:1.25;font-weight:600;letter-spacing:-.027em;margin:0}
-.lga p{margin:0}
+.lga p{margin:0;color:#F1F6F8}
+.lga li,.lga summary,.lga b{color:#fff}
 .lga .grad{background:var(--g-head);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lga .eyebrow{font-size:12px;line-height:1.75;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-light)}
 .lga .lead{font-size:clamp(20px,2.2vw,26.4px);line-height:1.5;color:var(--ink-light);max-width:34em}
@@ -95,7 +96,15 @@
 .lga footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px}
 .lga .mt10{margin-top:10px}.lga .mt20{margin-top:20px}.lga .mt30{margin-top:30px}.lga .mt40{margin-top:40px}
 .lga .narrow{max-width:46em}
-.lga .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.lga .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.lga .area{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 26%,#10151D) 0%,#131922 75%);border-top:6px solid var(--c);border-radius:16px;padding:26px 26px 30px}
+.lga .area h3{color:var(--c);font-family:var(--display);font-size:28px;line-height:1.2;font-weight:700}
+.lga .area p{color:#fff;font-size:20px;line-height:1.5}
+.lga .stats{grid-template-columns:repeat(2,1fr);gap:22px}
+.lga .stat{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 26%,#10151D) 0%,#131922 75%);border:0;border-top:6px solid var(--c);border-radius:16px;padding:28px}
+.lga .stat .n{color:var(--c);font-size:54px}
+.lga .stat p{color:#fff;font-size:20px;line-height:1.5}
+.lga details p,.lga .ps,.lga .ps p,.lga .ticket .row{font-size:18px}
 @media (max-width:900px){.lga .areas{grid-template-columns:1fr 1fr}.lga .hero-grid,.lga .cols{grid-template-columns:1fr}.lga .stats{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.lga .areas{grid-template-columns:1fr}.lga section{padding-block:50px}.lga .stats{grid-template-columns:1fr}.lga .guarantee{padding:25px}}
 @media (prefers-reduced-motion:reduce){.lga *{transition:none !important}}
@@ -111,14 +120,14 @@
     <div class="hero-grid">
       <div>
         <p class="eyebrow">For Owners of Established Businesses Doing $2M to $20M</p>
-        <h1 class="mt20">Stop guessing what your marketing produces. Start <span class="grad">knowing</span>.</h1>
-        <p class="lead mt30">The Marketing Engine Audit finds what every tool, vendor, and subscription in your stack actually costs you and actually returns. You get a ranked, plain-English report you own. <b>$5,000, credited toward whatever we fix.</b></p>
+        <h1 class="mt20">You're paying for all this marketing. <span class="grad">Is it working?</span></h1>
+        <p class="lead mt30">I go through every tool, vendor, and subscription you pay for. You'll see what each one costs, what it brings back, and what to fix first. <b>$5,000, credited toward whatever we fix.</b></p>
         <div class="mt40"><a target="_blank" rel="noopener" class="btn-cta" href="https://api.leadconnectorhq.com/widget/bookings/marketing-engine-audit-call">Talk with Us</a></div>
       </div>
       <aside class="ticket" aria-label="Audit details">
         <div class="row"><span class="price">$5,000</span><br>Credited in full toward the next engagement</div>
         <div class="row"><b>The report is yours</b> either way, ranked by dollar impact</div>
-        <div class="row"><b>The guarantee:</b> if the audit doesn't document at least twice its fee in findings, you don't pay</div>
+        <div class="row"><b>My promise:</b> if I miss something we agreed to look at, I finish it at no charge</div>
         <div class="row"><b>Capacity:</b> Cynthia runs these personally and takes four a month</div>
       </aside>
     </div>
@@ -180,15 +189,15 @@
     <h2>What I Look At</h2>
     <p class="body-xl narrow mt30">Nine areas of your marketing. I find what's inefficient, and you get a plan for what to fix first.</p>
     <div class="areas mt40">
-      <div class="raised"><h3>Money</h3><p class="mt10">What every vendor and tool costs, and what it brings back</p></div>
-      <div class="raised"><h3>People and tools</h3><p class="mt10">Who owns each piece, and what overlaps</p></div>
-      <div class="raised"><h3>Measurement</h3><p class="mt10">What you can see today, and what you can't</p></div>
-      <div class="raised"><h3>Customers</h3><p class="mt10">Who buys from you, and where the openings are</p></div>
-      <div class="raised"><h3>Customer journey</h3><p class="mt10">How a stranger becomes a customer, and where they drop off</p></div>
-      <div class="raised"><h3>Email</h3><p class="mt10">How healthy your list is, and what it produces</p></div>
-      <div class="raised"><h3>Content and podcasts</h3><p class="mt10">What's getting seen, and what isn't</p></div>
-      <div class="raised"><h3>Search and AI</h3><p class="mt10">Whether Google and AI assistants name you</p></div>
-      <div class="raised"><h3>Website</h3><p class="mt10">What's missing, and what would build trust</p></div>
+      <div class="area" style="--c:#BEE417"><h3>Money</h3><p class="mt10">What every vendor and tool costs, and what it brings back</p></div>
+      <div class="area" style="--c:#8FDB2E"><h3>People and tools</h3><p class="mt10">Who owns each piece, and what overlaps</p></div>
+      <div class="area" style="--c:#4FD05A"><h3>Measurement</h3><p class="mt10">What you can see today, and what you can't</p></div>
+      <div class="area" style="--c:#22C98A"><h3>Customers</h3><p class="mt10">Who buys from you, and where the openings are</p></div>
+      <div class="area" style="--c:#1FC7B0"><h3>Customer journey</h3><p class="mt10">How a stranger becomes a customer, and where they drop off</p></div>
+      <div class="area" style="--c:#22C7D6"><h3>Email</h3><p class="mt10">How healthy your list is, and what it produces</p></div>
+      <div class="area" style="--c:#38BDF8"><h3>Content and podcasts</h3><p class="mt10">What's getting seen, and what isn't</p></div>
+      <div class="area" style="--c:#60A5FA"><h3>Search and AI</h3><p class="mt10">Whether Google and AI assistants name you</p></div>
+      <div class="area" style="--c:#A78BFA"><h3>Website</h3><p class="mt10">What's missing, and what would build trust</p></div>
     </div>
   </div>
 </section>
@@ -196,12 +205,12 @@
 <section style="padding-top:0">
   <div class="wrap">
     <h2>What the Audit Has Found</h2>
-    <p class="mt20" style="font-size:14px">Results from client engagements, anonymized.</p>
+    <p class="mt20" style="font-size:19px">Real client results. Names left out.</p>
     <div class="stats mt30">
-      <div class="stat"><div class="n lime">$500,000</div><p>Closed from a tax attorney's email list that had been dark for two years, warmed properly over four months.</p></div>
-      <div class="stat"><div class="n accent">31,000</div><p>Views from one video on a precious metals dealer's channel, with 300 new subscribers against a 3,000 subscriber annual goal.</p></div>
-      <div class="stat"><div class="n cyan">300,000</div><p>Search impressions in a year on one client's restructured content, up from roughly 1,000.</p></div>
-      <div class="stat"><div class="n lime">#1</div><p>A client's eleven year old page, refreshed: now the top page on the site and cited in AI answers.</p></div>
+      <div class="stat" style="--c:#BEE417"><div class="n">$500,000</div><p>Closed from a tax attorney's email list that had been dark for two years, warmed properly over four months.</p></div>
+      <div class="stat" style="--c:#22C98A"><div class="n">31,000</div><p>Views from one video on a precious metals dealer's channel, with 300 new subscribers against a 3,000 subscriber annual goal.</p></div>
+      <div class="stat" style="--c:#22C7D6"><div class="n">300,000</div><p>Search impressions in a year on one client's restructured content, up from roughly 1,000.</p></div>
+      <div class="stat" style="--c:#A78BFA"><div class="n">#1</div><p>A client's eleven year old page, refreshed: now the top page on the site and cited in AI answers.</p></div>
     </div>
   </div>
 </section>
@@ -209,8 +218,8 @@
 <section style="padding-top:0">
   <div class="wrap">
     <div class="guarantee">
-      <h3>If the Audit Doesn't Find You at Least Twice Its Fee, You Don't Pay for It</h3>
-      <p class="body-xl mt20">Every finding in your report carries a dollar figure: the overlapping tools, the unworked list, the spend nothing tracks. If those figures don't add up to at least $10,000, twice the audit fee, the fee comes back. In 27 years I haven't met the stack where the leaks were smaller than the audit.</p>
+      <h3>My Promise to You</h3>
+      <p class="body-xl mt20">You'll know what every tool and vendor costs, what it brings back, and what to fix first. If I miss something we agreed to look at, I'll finish it at no charge. And your $5,000 goes toward whatever we do next.</p>
     </div>
   </div>
 </section>
@@ -242,7 +251,7 @@
       <details><summary>We already have vendors.</summary><p>Good. The audit measures them. The ones producing will love it, because for the first time there will be a document that proves it.</p></details>
       <details><summary>Will this be another report in a drawer?</summary><p>The report is ranked by dollar impact and walked through live. The first item on the list usually pays for the document.</p></details>
       <details><summary>Can't you just fix things as you find them?</summary><p>No. We cap the doing, not the seeing. You get the whole picture first, then decide. That protects you from the "while we're in here" invoice.</p></details>
-      <details><summary>We've been burned by marketers before.</summary><p>That is the reason this starts with a $5,000 diagnosis instead of a monthly commitment. Small check, full visibility, then you decide. And the fee is credited toward whatever comes next, if anything does.</p></details>
+      <details><summary>We've been burned by marketers before.</summary><p>That is the reason this starts with a $5,000 diagnosis instead of a monthly commitment. One fee, full visibility, then you decide. And the fee is credited toward whatever comes next, if anything does.</p></details>
       <details><summary>What do you need from us?</summary><p>Access, and about two hours of your team's time. Your calendar barely notices.</p></details>
       <details><summary>Why is a $5,000 audit worth it against what agencies charge?</summary><p>Audits of this depth run $3,000 to $10,000, and most arrive as a deck of opinions. This one arrives as an inventory with dollar figures on it. You pay for it once, against marketing bills that come every month.</p></details>
     </div>
@@ -265,7 +274,7 @@
     </div>
     <div class="ps mt40">
       <p><b>PS.</b> If you read this far and thought "we're probably fine," come to one of my free Wednesday workshops first and bring your questions. <a href="https://learnwithcynthia.ai/wednesdays" style="color:#07B6D5">Save your seat</a></p>
-      <p class="mt20"><b>PPS.</b> The guarantee means the only way to lose $5,000 here is to not find out what the pile is costing you. If the audit can't show you twice the fee, you keep the fee. If it can, you'll wish you had run it a year ago.</p>
+      <p class="mt20"><b>PPS.</b> Your $5,000 is credited toward whatever we do next, and the report is yours either way.</p>
     </div>
   </div>
 </section>
